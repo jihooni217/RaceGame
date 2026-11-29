@@ -28,7 +28,7 @@
 | [`rabbit.cs`](Assets/Scripts/rabbit.cs) | 토끼. 처음 누른 뒤 0.2의 같은 속도로 이동 |
 | [`GameDirector.cs`](Assets/Scripts/GameDirector.cs) | 깃발과 거북이의 x 좌표 차이를 TextMeshPro 글자로 표시, 지나면 `GameOver` |
 
-화면 빠르기는 60프레임으로 고정했습니다(`Application.targetFrameRate`).
+화면은 초당 60프레임으로 고정했습니다(`Application.targetFrameRate`).
 
 ## 실행
 
